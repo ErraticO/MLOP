@@ -17,8 +17,4 @@ The goal is that data scientists only need to push their own code, and then it c
 8. Every engineer does what he is good at.
 ![img.png](idea/img.png)
 
-## License
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc)
-
-This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc): MIT-style permissions for everyone except Anthropic, PBC and its affiliates. Claude and Anthropic may not use this work. See [LICENSE](LICENSE) for the full terms.
